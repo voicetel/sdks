@@ -51,7 +51,7 @@ VoiceML, VoiceTel's programmable voice and messaging service, has its own SDKs. 
 
 | Project | Repo | Install | What it does |
 |---|---|---|---|
-| 📞 **VoiceML RTC SDK** | [voiceml-rtc-sdk](https://github.com/voicetel/voiceml-rtc-sdk) | `npm install @voicetel.com/voiceml-rtc sip.js@0.21.2` | Client-side TypeScript / JavaScript WebRTC calling SDK: SIP over secure WebSocket and WebRTC voice for web pages, Electron apps and Capacitor apps, with a strongly typed `Device` and `Call` API and short-lived access-token authentication. Latest release [v0.4.0](https://github.com/voicetel/voiceml-rtc-sdk/releases/tag/v0.4.0); also a pinned browser bundle on [jsDelivr](https://cdn.jsdelivr.net/npm/@voicetel.com/voiceml-rtc@0.4.0/dist/browser/voiceml-rtc.min.js) (global `VoiceML`) |
+| 📞 **VoiceML RTC SDK** | [voiceml-rtc-sdk](https://github.com/voicetel/voiceml-rtc-sdk) | `npm install @voicetel.com/voiceml-rtc sip.js@0.21.2` | Client-side TypeScript / JavaScript WebRTC calling SDK: SIP over secure WebSocket and WebRTC voice for web pages, Electron apps and Capacitor apps, with a strongly typed `Device` and `Call` API and short-lived access-token authentication. Latest release [v0.4.1](https://github.com/voicetel/voiceml-rtc-sdk/releases/tag/v0.4.1); also a pinned browser bundle on [jsDelivr](https://cdn.jsdelivr.net/npm/@voicetel.com/voiceml-rtc@0.4.1/dist/browser/voiceml-rtc.min.js) (global `VoiceML`) |
 | 🎙️ **VoiceML REST SDKs** | [voiceml-sdks](https://github.com/voicetel/voiceml-sdks) | see the catalogue | Catalogue of the eight server-side VoiceML REST SDKs |
 
 ## ✨ What every SDK gives you

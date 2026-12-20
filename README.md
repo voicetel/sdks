@@ -11,6 +11,7 @@ Official client libraries for the [VoiceTel REST API](https://voicetel.com/docs/
 - [Pick your language](#-pick-your-language)
 - [SDKs](#-sdks)
 - [Tooling](#-tooling)
+- [VoiceML](#-voiceml)
 - [What every SDK gives you](#-what-every-sdk-gives-you)
 - [API Documentation](#-api-documentation)
 - [Authentication, in 30 seconds](#-authentication-in-30-seconds)
@@ -43,6 +44,15 @@ Each row links straight to the SDK repo. All twelve cover the same **88 operatio
 |---|---|---|
 | 🖥️ **CLI / REPL** | [cli](https://github.com/voicetel/cli) | `go install github.com/voicetel/cli@latest` — interactive REPL with command history and tab autocomplete |
 | 📬 **API Collections** | [api-collections](https://github.com/voicetel/api-collections) | Postman + Bruno collections covering every endpoint; auto-installs the bearer after login |
+
+## 📞 VoiceML
+
+VoiceML, VoiceTel's programmable voice and messaging service, has its own SDKs. They target the VoiceML APIs, not the VoiceTel REST API above, so they are listed apart and are not part of the twelve.
+
+| Project | Repo | Install | What it does |
+|---|---|---|---|
+| 📞 **VoiceML RTC SDK** | [voiceml-rtc-sdk](https://github.com/voicetel/voiceml-rtc-sdk) | `npm install @voicetel.com/voiceml-rtc sip.js@0.21.2` | Client-side TypeScript / JavaScript WebRTC calling SDK: SIP over secure WebSocket and WebRTC voice for web pages, Electron apps and Capacitor apps, with a strongly typed `Device` and `Call` API and short-lived access-token authentication. Latest release [v0.4.0](https://github.com/voicetel/voiceml-rtc-sdk/releases/tag/v0.4.0); also a pinned browser bundle on [jsDelivr](https://cdn.jsdelivr.net/npm/@voicetel.com/voiceml-rtc@0.4.0/dist/browser/voiceml-rtc.min.js) (global `VoiceML`) |
+| 🎙️ **VoiceML REST SDKs** | [voiceml-sdks](https://github.com/voicetel/voiceml-sdks) | see the catalogue | Catalogue of the eight server-side VoiceML REST SDKs |
 
 ## ✨ What every SDK gives you
 
@@ -130,7 +140,7 @@ Each repo has its own contribution rules in its `README`. In general:
 
 ## 📄 License
 
-Every SDK in this catalogue is licensed under the **MIT License**. See each repo's `LICENSE` file (and this repo's [LICENSE](LICENSE)).
+Every VoiceTel REST API SDK in this catalogue is licensed under the **MIT License**. See each repo's `LICENSE` file (and this repo's [LICENSE](LICENSE)). The VoiceML projects listed under [VoiceML](#-voiceml) carry their own terms: the VoiceML RTC SDK is **MIT with Commons Clause**; read the `LICENSE` in each repository.
 
 ---
 
